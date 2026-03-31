@@ -19,11 +19,11 @@ add new API methods:
 ' id 'd400f1fb-3581-4de8-9380-efe980981262' date '25 July 2013' time '4:11:13 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.111' message 'Issue #191: fix onWarning ... tests should pass
 Issue #192: start work on onLock: implementation ... will tests pass?
 ' id '5427f73b-c3eb-4622-a861-b0343d69cf1d' date '24 July 2013' time '6:41:16 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.110' message 'Issue #191: initial implementation ... starting on test case
-' id 'e5d830b9-809e-4d64-8341-d81e45d18de7' date '24 July 2013' time '4:01:40 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.109' message 'Issue #172: replace source references to ss3.gemstone.com
+' id 'e5d830b9-809e-4d64-8341-d81e45d18de7' date '24 July 2013' time '4:01:40 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.109' message 'Issue #172: replace source references to ss3.gemtalksystems.com
 ' id '00d8693d-7ca3-4fba-a201-54905f9b6891' date '29 June 2013' time '12:29:46 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.108' message 'update Metacello-Base bootstrapping logic in support of https://github.com/dalehenrich/builderCI/issues/51
 ' id '67331427-9aa5-46a6-9d31-e03de1e0ba7e' date '8 May 2013' time '12:01:13 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.107' message '- bootstrap from Metacello-Base needs to load Metacello-PharoCommonPlatform
 ' id 'df5acc6b-292b-4c76-b992-76bff252a6c6' date '8 May 2013' time '12:25:52 am' author 'dkh' ancestors ((name 'Metacello-Base-dkh.106' message '- workaround for SmalltalkHub Issue 21: corrupted package...propogate new package to Metacello-Base
-' id 'a67c156e-b139-4687-b6e1-dd6b577af560' date '7 May 2013' time '11:13:04 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.105' message 'switch to using http://smalltalkhub.com/mc/dkh/metacello/main as alternate repository to http://seaside.gemstone.com/ss/metacello
+' id 'a67c156e-b139-4687-b6e1-dd6b577af560' date '7 May 2013' time '11:13:04 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.105' message 'switch to using http://smalltalkhub.com/mc/dkh/metacello/main as alternate repository to http://seaside.gemtalksystems.com/ss/metacello
 ' id 'b92f5b77-2481-4173-afd9-ecf739ccbc24' date '7 May 2013' time '1:27:30 pm' author 'dkh' ancestors ((name 'Metacello-Base-dkh.104' message '1.0-beta.32.1 (dkh.758):
 - Issue #65: port to Pharo-2.0
   https://github.com/dalehenrich/metacello-work/issues/65
